@@ -1,0 +1,167 @@
+[
+  {
+    "model": "learning.category",
+    "pk": 1,
+    "fields": {
+      "name": "Web Development",
+      "slug": "web-development",
+      "description": "Learn HTML, CSS, and JavaScript."
+    }
+  },
+  {
+    "model": "learning.category",
+    "pk": 2,
+    "fields": {
+      "name": "Data Science",
+      "slug": "data-science",
+      "description": "Data analysis, visualization, and machine learning."
+    }
+  },
+  {
+    "model": "learning.course",
+    "pk": 1,
+    "fields": {
+      "title": "Introduction to Web Development",
+      "slug": "intro-web-dev",
+      "description": "Fundamentals of HTML, CSS, and JavaScript.",
+      "category": 1,
+      "published": true,
+      "created_at": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "learning.course",
+    "pk": 2,
+    "fields": {
+      "title": "Data Science Basics",
+      "slug": "data-science-basics",
+      "description": "Learn Python for data analysis and basic ML.",
+      "category": 2,
+      "published": true,
+      "created_at": "2025-01-02T00:00:00Z"
+    }
+  },
+  {
+    "model": "learning.module",
+    "pk": 1,
+    "fields": {
+      "course": 1,
+      "title": "HTML Basics",
+      "order": 1
+    }
+  },
+  {
+    "model": "learning.module",
+    "pk": 2,
+    "fields": {
+      "course": 2,
+      "title": "Introduction to Pandas",
+      "order": 1
+    }
+  },
+  {
+    "model": "learning.video",
+    "pk": 1,
+    "fields": {
+      "module": 1,
+      "title": "HTML Overview",
+      "url": "https://example.com/html-overview",
+      "duration_seconds": 600
+    }
+  },
+  {
+    "model": "learning.video",
+    "pk": 2,
+    "fields": {
+      "module": 2,
+      "title": "Pandas DataFrame Basics",
+      "url": "https://example.com/pandas-basics",
+      "duration_seconds": 720
+    }
+  },
+  {
+    "model": "learning.quiz",
+    "pk": 1,
+    "fields": {
+      "module": 1,
+      "title": "HTML Fundamentals Quiz",
+      "passing_score": 0.6
+    }
+  },
+  {
+    "model": "learning.quiz",
+    "pk": 2,
+    "fields": {
+      "module": 2,
+      "title": "Pandas Basics Quiz",
+      "passing_score": 0.6
+    }
+  },
+  {
+    "model": "learning.question",
+    "pk": 1,
+    "fields": {
+      "quiz": 1,
+      "text": "What does HTML stand for?",
+      "order": 1
+    }
+  },
+  {
+    "model": "learning.question",
+    "pk": 2,
+    "fields": {
+      "quiz": 1,
+      "text": "Which tag is used for the largest heading?",
+      "order": 2
+    }
+  },
+  {
+    "model": "learning.option",
+    "pk": 1,
+    "fields": {
+      "question": 1,
+      "text": "Hyper Text Markup Language",
+      "is_correct": true
+    }
+  },
+  {
+    "model": "learning.option",
+    "pk": 2,
+    "fields": {
+      "question": 1,
+      "text": "High Tool Markup Language",
+      "is_correct": false
+    }
+  },
+  {
+    "model": "learning.option",
+    "pk": 3,
+    "fields": {
+      "question": 2,
+      "text": "<h1>",
+      "is_correct": true
+    }
+  },
+  {
+    "model": "learning.option",
+    "pk": 4,
+    "fields": {
+      "question": 2,
+      "text": "<heading>",
+      "is_correct": false
+    }
+  },
+  {
+    "model": "learning.exercise",
+    "pk": 1,
+    "fields": {
+      "module": 1,
+      "title": "HTML Tag Ordering",
+      "instructions": "Arrange the tags in the correct order.",
+      "payload": {
+        "items": ["<html>", "<body>", "<h1>", "<p>"],
+        "solution": ["<html>", "<body>", "<h1>", "<p>"]
+      }
+    }
+  }
+]
